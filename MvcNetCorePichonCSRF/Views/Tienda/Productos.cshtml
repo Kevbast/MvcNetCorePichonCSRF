@@ -1,6 +1,8 @@
 ﻿<h1>Listado productos</h1>
 
 <form method="post">
+    @* //para la seguridad del post *@
+    @Html.AntiForgeryToken()
     <label>Direccion de envio</label>
     <input type="type" name="direccion" class="form-control" />
 

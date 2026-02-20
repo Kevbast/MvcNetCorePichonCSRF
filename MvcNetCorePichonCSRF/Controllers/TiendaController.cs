@@ -14,6 +14,7 @@ namespace MvcNetCorePichonCSRF.Controllers
 
             return View();
         }
+        [ValidateAntiForgeryToken]
         [HttpPost]
         public IActionResult Productos(string direccion,string[] producto)
         {
